@@ -1,0 +1,34 @@
+<section class="bio">
+    <h1>{{bio.name}}</h1>
+    <h2>{{bio.title}}</h2>
+    <p class="bio-description">{{bio.description}}</p>
+
+    <div class="contact">
+        <a href="mailto:{{bio.email}}" class="email">{{bio.email}}</a>
+    </div>
+
+    <div class="social-links">
+        {{#each bio.social}}
+        <a href="{{url}}" target="_blank" rel="noopener noreferrer">{{name}}</a>
+        {{/each}}
+    </div>
+</section>
+
+<section class="projects-gallery">
+    <h2>Projects</h2>
+    <div class="project-grid">
+        {{#each projects}}
+        <article class="project-card">
+            <a href="projects/{{slug}}.html">
+                <img src="images/projects/{{mainImage}}" alt="{{title}}">
+                <h3>{{title}}</h3>
+                <div class="tags">
+                    {{#each tags}}
+                    <span class="tag">{{this}}</span>
+                    {{/each}}
+                </div>
+            </a>
+        </article>
+        {{/each}}
+    </div>
+</section>

@@ -1,0 +1,20 @@
+slug: example-project
+title: Example Project
+description: |
+  This is an example project to demonstrate the portfolio generator.
+
+  You can replace this with your own projects by creating new YAML files in the content/projects directory.
+
+  Each project can have multiple tags, images, and detailed descriptions.
+location: Remote
+date: 2026-01-15
+period: January 2026
+tags:
+  - Web Development
+  - React
+  - TypeScript
+mainImage: example-project/main.jpg
+gallery:
+  - example-project/gallery-1.jpg
+  - example-project/gallery-2.jpg
+link: https://github.com/leondealmeida/example

@@ -1,0 +1,21 @@
+slug: portfolio-ssg
+title: Portfolio Static Site Generator
+description: |
+  A custom-built static site generator with zero dependencies. Built from scratch using only Node.js built-in modules.
+
+  Features a custom YAML parser, template engine with {{}} syntax, and generates a beautiful minimalist portfolio website.
+
+  Perfect example of building tools from first principles without relying on external libraries.
+location: São Paulo, Brazil
+date: 2026-02-23
+period: February 2026
+tags:
+  - Node.js
+  - Static Site Generator
+  - Web Development
+  - JavaScript
+mainImage: portfolio-ssg/main.jpg
+gallery:
+  - portfolio-ssg/screenshot-1.jpg
+  - portfolio-ssg/screenshot-2.jpg
+link: https://github.com/leondealmeida/portfolio

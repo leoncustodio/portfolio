@@ -1,0 +1,48 @@
+<article class="project-detail">
+    <nav class="back-link">
+        <a href="../index.html">← Back to Projects</a>
+    </nav>
+
+    <h1>{{project.title}}</h1>
+
+    <div class="meta">
+        <span>{{project.location}}</span>
+        <span>•</span>
+        <span>{{project.date}}</span>
+        {{#if project.period}}
+        <span>•</span>
+        <span>{{project.period}}</span>
+        {{/if}}
+    </div>
+
+    <div class="tags">
+        {{#each project.tags}}
+        <span class="tag">{{this}}</span>
+        {{/each}}
+    </div>
+
+    <img class="main-image" src="../images/projects/{{project.mainImage}}" alt="{{project.title}}">
+
+    <div class="description">{{project.description}}</div>
+
+    {{#if project.link}}
+    <div class="project-link">
+        <a href="{{project.link}}" target="_blank" rel="noopener noreferrer">View Project →</a>
+    </div>
+    {{/if}}
+
+    {{#if project.gallery}}
+    <section class="gallery">
+        <h2>Gallery</h2>
+        <div class="gallery-grid">
+            {{#each project.gallery}}
+            <img src="../images/projects/{{this}}" alt="Gallery image">
+            {{/each}}
+        </div>
+    </section>
+    {{/if}}
+
+    <nav class="back-link">
+        <a href="../index.html">← Back to Projects</a>
+    </nav>
+</article>
